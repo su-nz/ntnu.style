@@ -1,0 +1,4 @@
+# 大型檔案不上傳 GitHub(單檔上限 100MB)
+# PDF 保留在本機,僅不納入版本控制
+asset/NTNU_VIS_all_20240905.pdf
+*.pdf
