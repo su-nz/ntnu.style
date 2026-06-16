@@ -16,7 +16,6 @@
 | [`tokens/ntnu-tokens.css`](tokens/ntnu-tokens.css) | CSS 變數(`--ntnu-*`),可直接 import 套用 |
 | [`tokens/tailwind.ntnu.cjs`](tokens/tailwind.ntnu.cjs) | Tailwind preset(`bg-ntnu-maroon`、`rounded-ntnu-lg`…) |
 | [`.claude/skills/ntnu-style/SKILL.md`](.claude/skills/ntnu-style/SKILL.md) | Claude Code 技能,輸入 `/ntnu-style` 即載入品牌規範 |
-| [`hp.design.md`](hp.design.md) | 參考用的範本(HP 設計系統),`ntnu.design.md` 的格式即仿照它 |
 | [`asset/`](asset/) | 校徽、標準字、名片等識別素材(PNG) |
 
 > ⚠️ 原始 270MB 的 VIS PDF 因超過 GitHub 100MB 上限,已列入 `.gitignore`,不在版控內。
