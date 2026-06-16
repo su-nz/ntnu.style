@@ -1,0 +1,142 @@
+/* =============================================================================
+   NTNU 國立臺灣師範大學 — Design Tokens (CSS Custom Properties)
+   Source of truth: ntnu.design.md (built from the official NTNU Visual Identity
+   System). Core hex are Pantone Color Bridge sRGB values; faculty hex are
+   sRGB conversions of the VIS CMYK builds (verify against Pantone for print).
+   ============================================================================= */
+
+:root {
+  /* ---- Brand & Accent ---------------------------------------------------- */
+  --ntnu-maroon:        #93272c; /* Pantone 7622 C — primary, the lone signal  */
+  --ntnu-maroon-deep:   #6e1d22; /* pressed / visited / gradient dark edge      */
+  --ntnu-red-bright:    #ba0c2f; /* Pantone 200 C — gradient partner / accent   */
+  --ntnu-maroon-soft:   #f4e3e4; /* pale tint surface (selected rows, quotes)   */
+  --ntnu-navy:          #003865; /* Pantone 2955 C — approved secondary brand   */
+
+  /* ---- Ink / Text -------------------------------------------------------- */
+  --ntnu-ink:           #2d2926; /* Pantone Black C — warm near-black body ink  */
+  --ntnu-ink-deep:      #000000; /* pure black — wordmark, hairlines            */
+  --ntnu-on-primary:    #ffffff; /* text on maroon/navy/charcoal                */
+  --ntnu-charcoal-text: #53565a; /* Cool Gray 11 C — secondary text             */
+  --ntnu-graphite-text: #75787b; /* Cool Gray 9 C — fine print / metadata       */
+
+  /* ---- Surface / Neutral ------------------------------------------------- */
+  --ntnu-canvas:        #ffffff; /* page background                            */
+  --ntnu-paper:         #ffffff; /* card surface                              */
+  --ntnu-cloud:         #f5f5f4; /* Cool Gray 1 C — lightest band             */
+  --ntnu-fog:           #e6e6e3; /* Cool Gray 2-3 C — section band            */
+  --ntnu-mist:          #c8c9c7; /* Cool Gray 3 C — mosaic gray tile          */
+  --ntnu-steel:         #a7a8aa; /* Cool Gray 6 C — hairline / border         */
+  --ntnu-charcoal-band: #53565a; /* Cool Gray 11 C — dark slab / footer       */
+  --ntnu-black6:        #25282a; /* Black 6 C — richest near-black            */
+
+  /* ---- Ceremonial metallics (certificates, embossing) -------------------- */
+  --ntnu-gold:          #86754e; /* Pantone 874 C */
+  --ntnu-silver:        #8a8d8f; /* Pantone 877 C */
+
+  /* ---- Semantic aliases -------------------------------------------------- */
+  --ntnu-primary:       var(--ntnu-maroon);
+  --ntnu-primary-pressed: var(--ntnu-maroon-deep);
+  --ntnu-link:          var(--ntnu-maroon);
+  --ntnu-link-visited:  var(--ntnu-maroon-deep);
+  --ntnu-bg:            var(--ntnu-canvas);
+  --ntnu-text:          var(--ntnu-ink);
+  --ntnu-text-muted:    var(--ntnu-charcoal-text);
+  --ntnu-border:        var(--ntnu-steel);
+
+  /* ---- Signature gradient (mosaic weave maroon -> bright red) ------------ */
+  --ntnu-gradient-mosaic: linear-gradient(90deg, var(--ntnu-maroon), var(--ntnu-red-bright));
+
+  /* ---- Typography -------------------------------------------------------- */
+  --ntnu-font-sans:  "Helvetica Neue", Arial, "Inter", "Source Han Sans TC", "Noto Sans TC", system-ui, sans-serif;
+  --ntnu-font-serif: "Minion Pro", "Source Serif 4", "Noto Serif TC", Georgia, serif;
+  /* English wordmark only — supplied as artwork; this is the substitute spec  */
+  --ntnu-font-wordmark: "Helvetica Neue Condensed Bold", "Arial Narrow", sans-serif;
+
+  --ntnu-text-display-xxl: 64px; --ntnu-leading-display-xxl: 1.08;
+  --ntnu-text-display-xl:  48px; --ntnu-leading-display-xl:  1.10;
+  --ntnu-text-display-lg:  36px; --ntnu-leading-display-lg:  1.15;
+  --ntnu-text-display-md:  28px; --ntnu-leading-display-md:  1.20;
+  --ntnu-text-display-sm:  22px; --ntnu-leading-display-sm:  1.25;
+  --ntnu-text-display-xs:  18px;
+  --ntnu-text-body-lg:     18px;
+  --ntnu-text-body-md:     16px; --ntnu-leading-body:        1.60;
+  --ntnu-text-caption-md:  14px;
+  --ntnu-text-caption-sm:  12px;
+  --ntnu-weight-light:   300;
+  --ntnu-weight-regular: 400;
+  --ntnu-weight-medium:  500;
+  --ntnu-weight-bold:    700;
+
+  /* ---- Radius ------------------------------------------------------------ */
+  --ntnu-radius-none: 0;
+  --ntnu-radius-xs:   2px;
+  --ntnu-radius-sm:   4px;   /* buttons, inputs */
+  --ntnu-radius-md:   6px;
+  --ntnu-radius-lg:   8px;   /* cards, rows */
+  --ntnu-radius-xl:   12px;  /* feature tiles, photo frames */
+  --ntnu-radius-pill: 9999px;
+  --ntnu-radius-full: 50%;   /* the 校徽 emblem ONLY */
+
+  /* ---- Spacing (8px base) ------------------------------------------------ */
+  --ntnu-space-xxs: 4px;
+  --ntnu-space-xs:  8px;
+  --ntnu-space-sm:  12px;
+  --ntnu-space-md:  16px;
+  --ntnu-space-lg:  20px;
+  --ntnu-space-xl:  24px;
+  --ntnu-space-xxl: 32px;
+  --ntnu-space-section: 80px;
+
+  /* ---- Elevation --------------------------------------------------------- */
+  --ntnu-shadow-soft:  0 2px 8px rgba(45, 41, 38, 0.08);  /* cards / tiles  */
+  --ntnu-shadow-modal: 0 8px 24px rgba(45, 41, 38, 0.14); /* overlays       */
+
+  /* ---- Auxiliary / Faculty palette (sub-brand color-coding ONLY) --------- */
+  /* sRGB ≈ from VIS CMYK builds — confirm against Pantone Bridge for print.  */
+  --ntnu-faculty-cream:      #fafad7; /* P 1-10 C */
+  --ntnu-faculty-sand:       #f2d996; /* 7401 C   */
+  --ntnu-faculty-peach:      #ffb296; /* 712 C    */
+  --ntnu-faculty-amber:      #deab26; /* 143 C    */
+  --ntnu-faculty-orange:     #ff671f; /* 165 C    */
+  --ntnu-faculty-red:        #d22730; /* 1795 C   */
+  --ntnu-faculty-rose:       #ba4f6e; /* 7607 C   */
+  --ntnu-faculty-wine:       #6c3257; /* 4985 C   */
+  --ntnu-faculty-periwinkle: #8a8cbd; /* 7680 C   */
+  --ntnu-faculty-violet:     #4a30d1; /* 7678 C   */
+  --ntnu-faculty-lavender:   #ad8ff0; /* 522 C    */
+  --ntnu-faculty-sage:       #ade087; /* 579 C    */
+  --ntnu-faculty-lime:       #6eff29; /* 7488 C   */
+  --ntnu-faculty-olive:      #717800; /* 105 C    */
+  --ntnu-faculty-mint:       #abdbbf; /* 7542 C   */
+  --ntnu-faculty-turquoise:  #54ffbd; /* 319 C    */
+  --ntnu-faculty-teal:       #45b0bd; /* 7459 C   */
+  --ntnu-faculty-pine:       #0c4f38; /* 330 C    */
+  --ntnu-faculty-slate:      #70b8c4; /* 7695 C   */
+  --ntnu-faculty-sky:        #008aeb; /* 3005 C   */
+  --ntnu-faculty-royal:      #1750e6; /* 647 C    */
+  --ntnu-faculty-navy-deep:  #022164; /* 302 C    */
+  --ntnu-faculty-bordeaux:   #6e2639; /* 7645 C   */
+
+  /* ---- Mascot (吉祥物 lion) — spirit/sports sub-brand only ---------------- */
+  --ntnu-mascot-mane:  #ff671f; /* 165 C */
+  --ntnu-mascot-skin:  #fcc89b; /* 712 C */
+  --ntnu-mascot-red:   #d22730; /* 1795 C */
+  --ntnu-mascot-gown:  #6e2639; /* 7645 C */
+}
+
+/* -----------------------------------------------------------------------------
+   Signature mosaic band (`mosaic-band`) — APPROXIMATION ONLY.
+   The true NTNU weave is a supplied vector asset on a modular X-grid. This is a
+   lightweight stand-in for prototyping; swap in the official artwork for prod.
+   -------------------------------------------------------------------------- */
+.ntnu-mosaic-band {
+  height: 16px;
+  background-color: var(--ntnu-maroon);
+  background-image:
+    linear-gradient(90deg, var(--ntnu-mist) 25%, transparent 25%, transparent 50%, var(--ntnu-mist) 50%, var(--ntnu-mist) 75%, transparent 75%);
+  background-size: 16px 16px;
+}
+.ntnu-mosaic-band--gradient {
+  background: var(--ntnu-gradient-mosaic);
+}
