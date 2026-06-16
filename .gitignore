@@ -3,3 +3,12 @@
 asset/NTNU_VIS_all_20240905.pdf
 *.pdf
 _vis_render/
+
+# 師大品牌素材不公開托管(著作權歸國立臺灣師範大學)
+# 本機可保留素材,但不上傳;asset/README.md 例外
+asset/*.png
+asset/*.jpg
+asset/*.jpeg
+asset/*.svg
+asset/*.ai
+asset/*.eps

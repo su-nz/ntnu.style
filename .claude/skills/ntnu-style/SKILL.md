@@ -29,4 +29,4 @@ Apply National Taiwan Normal University's official Visual Identity System to web
 - The **lion mascot** is a separate spirit/sports sub-brand voice — never beside the formal emblem lockup or in the masthead.
 
 ## Asset provenance
-Derived from the official 132-page NTNU Visual Identity System (`asset/NTNU_VIS_all_20240905.pdf`, gitignored for size) and www.ntnu.edu.tw. The emblem and calligraphic wordmark vector files should be obtained from NTNU's 公共事務中心 / 形象識別系統 for production use.
+Derived from the official 132-page NTNU Visual Identity System (`asset/NTNU_VIS_all_20240905.pdf`, gitignored for size) and www.ntnu.edu.tw. NTNU brand image assets are NOT hosted in this repo (copyright). Obtain the official emblem and calligraphic wordmark vector files from NTNU's identity system for production use: https://pr.ntnu.edu.tw/identification/ . "NTNU", 國立臺灣師範大學, the 校徽 emblem, and the wordmark are trademarks/copyright of NTNU; this is an unofficial reference (see LICENSE).

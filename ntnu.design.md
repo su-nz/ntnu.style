@@ -1,3 +1,12 @@
+<!--
+NTNU Style — unofficial, community-maintained brand reference. NOT affiliated
+with or endorsed by National Taiwan Normal University. "NTNU", 國立臺灣師範大學,
+the 校徽 emblem, the calligraphic standard wordmark, and the lion mascot are
+trademarks / copyright of National Taiwan Normal University; all rights remain
+with NTNU. This document licenses only its original descriptive text (MIT).
+See LICENSE and README.md.
+-->
+
 ## Overview
 
 NTNU (國立臺灣師範大學 / National Taiwan Normal University) reads like a century-old academic institution rendered with restrained, ceremonial precision. The whole system sits on **pure white** (`{colors.canvas}` — `#ffffff`) with warm cool-gray bands (`{colors.cloud}` / `{colors.fog}`) for alternating section rhythm. There is one chromatic identity color — **NTNU Maroon** (`{colors.primary}` — `#93272c`, Pantone 7622 C) — and one ink color (`{colors.ink}` — `#2d2926`, Pantone Black C); together they carry ninety percent of the system. The Latin voice is a single family — **Helvetica Neue** (bespoke-feeling neo-grotesque, official substitute Arial) — paired with **Minion Pro** for ceremonial serif moments and a CJK Gothic (黑體 / Source Han Sans) for Traditional Chinese body. Headings run Bold/Medium; body runs Regular/Light — clean, institutional, quietly authoritative.

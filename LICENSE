@@ -1,0 +1,80 @@
+NTNU Style — License & Trademark / Copyright Notice
+====================================================
+
+This repository contains TWO distinct categories of material. Read both
+sections before using anything here.
+
+------------------------------------------------------------------------
+1. ORIGINAL CONTRIBUTIONS  — licensed under the MIT License (below)
+------------------------------------------------------------------------
+The following were authored by the repository contributor(s) and are the
+contributor(s)' own work:
+
+  - the design-system documentation PROSE in ntnu.design.md
+  - the token files in tokens/
+  - the Claude Code skill in .claude/
+  - README.md and any build/tooling scripts
+
+These describe factual, publicly-observable brand attributes (color values,
+typeface names, layout rules) for educational and interoperability purposes.
+They are released under the MIT License set out at the bottom of this file.
+
+------------------------------------------------------------------------
+2. THIRD-PARTY TRADEMARKS & COPYRIGHTED ASSETS — NOT licensed here
+------------------------------------------------------------------------
+The following are NOT covered by the MIT License and are NOT licensed,
+sublicensed, or otherwise granted to anyone by this repository:
+
+  - "國立臺灣師範大學", "National Taiwan Normal University", "NTNU", "師大",
+    the school emblem (校徽), the calligraphic standard wordmark, the lion
+    mascot, and any image, layout, or specification reproduced from or
+    derived from National Taiwan Normal University's official Visual
+    Identity System manual — including all files under asset/.
+    >>> These are the registered trademarks and/or copyrighted works of
+        National Taiwan Normal University. All rights remain with NTNU.
+
+  - any other third-party brand referenced for comparison (e.g. "HP" and the
+    HP design system described in hp.design.md) — trademarks/copyright of
+    their respective owners.
+
+Use of NTNU's marks or assets — including any design produced with this
+project — requires the user to obtain their own authorization from National
+Taiwan Normal University and to comply with NTNU's identity-usage rules.
+This repository grants no such rights.
+
+------------------------------------------------------------------------
+NO AFFILIATION
+------------------------------------------------------------------------
+This is an unofficial, community-maintained reference. It is NOT affiliated
+with, sponsored by, endorsed by, or connected to National Taiwan Normal
+University in any way.
+
+------------------------------------------------------------------------
+TAKEDOWN
+------------------------------------------------------------------------
+If you are a rights holder (including National Taiwan Normal University) and
+believe any material here should be removed, please open a GitHub Issue or
+contact the maintainer; the material will be removed promptly.
+
+------------------------------------------------------------------------
+MIT License  (applies ONLY to category 1 above)
+------------------------------------------------------------------------
+Copyright (c) 2026 su-nz and ntnu.style contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
